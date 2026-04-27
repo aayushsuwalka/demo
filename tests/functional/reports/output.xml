@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.12 on win32)" generated="2026-04-27T10:39:58.794429" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Login" source="C:\Users\aayus_ucf5jw3\OneDrive\Desktop\Gully_Lab\tests\functional\test_login.robot">
+<test id="s1-t1" name="Testing" line="10">
+<kw name="Open Application" owner="common_resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-27T10:39:59.467736" level="INFO">Opening browser 'chrome' to base url 'https://gullylabs.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-27T10:39:59.466513" elapsed="137.287717"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-27T10:42:16.812121" elapsed="1.340631"/>
+</kw>
+<arg>https://gullylabs.com/</arg>
+<doc>Opens the application</doc>
+<status status="PASS" start="2026-04-27T10:39:59.462316" elapsed="138.696420"/>
+</kw>
+<kw name="Login to the User" owner="login_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-27T10:42:18.223121" level="INFO">Clicking element 'xpath=(//a[@class='no-style'])[29]'.</msg>
+<msg time="2026-04-27T10:42:23.064573" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-04-27T10:42:23.128977" level="FAIL">Element with locator 'xpath=(//a[@class='no-style'])[29]' not found.</msg>
+<arg>${acc_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-04-27T10:42:18.198837" elapsed="6.190412">Element with locator 'xpath=(//a[@class='no-style'])[29]' not found.</status>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Clicking Login Button</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-27T10:42:24.397427" elapsed="0.000617"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${email_field}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-04-27T10:42:24.401572" elapsed="0.000490"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Entering email</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-27T10:42:24.403711" elapsed="0.000387"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${pwd_field}</arg>
+<arg>${pwd}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-04-27T10:42:24.406217" elapsed="0.001453"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Entering Password</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-27T10:42:24.409422" elapsed="0.000980"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>${sign_in_link}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-04-27T10:42:24.412472" elapsed="0.001148"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Clickin on Sign In</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-27T10:42:24.415958" elapsed="0.000450"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>20s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-04-27T10:42:24.421049" elapsed="0.000508"/>
+</kw>
+<arg>aayush.suwalka08@gmail.com</arg>
+<arg>Aayush@gullylabs</arg>
+<doc>it login to the user</doc>
+<status status="FAIL" start="2026-04-27T10:42:18.183408" elapsed="6.242106">Element with locator 'xpath=(//a[@class='no-style'])[29]' not found.</status>
+</kw>
+<kw name="Close Application" owner="common_resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-04-27T10:42:24.448842" elapsed="10.685732"/>
+</kw>
+<status status="PASS" start="2026-04-27T10:42:24.440347" elapsed="10.695485"/>
+</kw>
+<doc>check if the user is able to login</doc>
+<tag>functional</tag>
+<status status="FAIL" start="2026-04-27T10:39:59.459325" elapsed="155.679580">Element with locator 'xpath=(//a[@class='no-style'])[29]' not found.</status>
+</test>
+<status status="FAIL" start="2026-04-27T10:39:58.798875" elapsed="156.374407"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">functional</stat>
+</tag>
+<suite>
+<stat name="Test Login" id="s1" pass="0" fail="1" skip="0">Test Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
